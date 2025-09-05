@@ -1,0 +1,8 @@
+requests
+pytz
+aiohttp
+flask
+psutil
+rich
+prettytable
+colorama
